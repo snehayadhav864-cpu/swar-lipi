@@ -1,0 +1,15 @@
+{
+    "tfjsSpeechCommandsVersion": "0.4.0",
+    "modelName": "TMv2",
+    "timeStamp": "2020-07-15T11:15:29.999Z",
+    "wordLabels": [
+      "Dhaivatham",
+      "Gandharam",
+      "Madhyamam",
+      "Nishadham",
+      "Panchamam",
+      "Rishabam",
+      "Shadjam",
+      "_background_noise_"
+    ]
+  }

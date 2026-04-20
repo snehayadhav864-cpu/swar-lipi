@@ -1,0 +1,42 @@
+{
+  "name": "swar-lipi",
+  "version": "1.0.0",
+  "description": "A Lightweight Audio-to-Notation Transcriber for Indian Classical & Folk Music",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test-supabase": "node test-supabase.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "autoprefixer": "^10.4.0",
+    "dotenv": "^17.2.3",
+    "framer-motion": "^12.23.22",
+    "lucide-react": "^0.292.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "indian-music",
+    "notation",
+    "swar",
+    "classical-music",
+    "folk-music"
+  ],
+  "author": "Swar LIPI Team",
+  "license": "MIT"
+}

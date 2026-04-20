@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Baloo+Tamma+2:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saffron: #FF9933;
+  --vermillion: #FF6B35;
+  --gold: #FFD700;
+  --ivory: #FFFFF0;
+  --deep-red: #B22222;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Poppins', 'Baloo Tamma 2', sans-serif;
+  background: linear-gradient(135deg, #FFFFF0 0%, #FFF8DC 100%);
+  min-height: 100vh;
+}
+
+.swar-glow {
+  text-shadow: 0 0 10px rgba(255, 153, 51, 0.5);
+}
+
+.tanpura-bg {
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FF9933' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Accessibility improvements */
+.focus-visible:focus {
+  outline: 2px solid var(--saffron);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .bg-saffron { background-color: #CC7700 !important; }
+  .text-deepRed { color: #990000 !important; }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Large text support */
+@media (min-width: 1024px) {
+  .text-lg { font-size: 1.25rem; }
+  .text-xl { font-size: 1.5rem; }
+}
+
+/* Focus indicators for keyboard navigation */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--saffron);
+  outline-offset: 2px;
+}
